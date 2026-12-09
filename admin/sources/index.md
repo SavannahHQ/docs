@@ -16,6 +16,9 @@ Savannah comes with support for a number of popular community platforms which ca
 | [Salesforce (SFDC)](salesforce.md) | Name and Account |
 | [Stack Exchange](stackexchange.md) | Questions, Answers and Comments |
 | [Blog](rss.md)                     | Articles and Comments in an RSS feed |
+| [Reddit](reddit.md)                | Posts and Comments in your Subreddits |
+| [Meetup](meetup.md)                | Events and Attendees in your Meetup Groups |
+| [Calendar (iCal)](ical.md)         | Events and Attendees in a shared calendar |
 
 
 # Channels
