@@ -27,7 +27,7 @@ Reddit asks every app to identify itself with its own user agent, in the form `w
 | `REDDIT_CLIENT_SECRET` | `REDDIT_CLIENT_SECRET` | The secret |
 | `REDDIT_USER_AGENT` | `REDDIT_USER_AGENT` | Your app's user agent, for example `web:org.example.savannah:1.0 (by /u/your-reddit-username)`. When it isn't set, Savannah sends a generic one without a username. |
 
-Stock Savannah doesn't read these from the environment, so add `REDDIT_CLIENT_ID` and `REDDIT_CLIENT_SECRET` to `savannah/settings.py` (see [Settings](index.html#settings)). Stock Savannah also has no `REDDIT_USER_AGENT` setting, and always sends its own fixed user agent. The setting is part of the changes proposed in [#66](https://github.com/SavannahHQ/Savannah/issues/66).
+Stock Savannah doesn't read these from the environment, so add `REDDIT_CLIENT_ID` and `REDDIT_CLIENT_SECRET` to `savannah/settings.py` (see [Settings](index.html#settings)). Stock Savannah also has no `REDDIT_USER_AGENT` setting, and always sends its own fixed user agent. The setting is proposed in [SavannahHQ/Savannah#73](https://github.com/SavannahHQ/Savannah/pull/73).
 
 ## In Savannah
 

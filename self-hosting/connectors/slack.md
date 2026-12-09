@@ -4,7 +4,7 @@
 
 Savannah uses Slack's current OAuth flow (`oauth/v2/authorize` and `oauth.v2.access`), which is the one a newly created Slack app uses. It has been tested against Slack's documented responses, but not yet against a live workspace.
 
-> **Stock Savannah** uses Slack's older OAuth flow, which was made for Slack's classic apps. Slack no longer lets you create classic apps, so to connect a new Slack app you'll need the updated sign-in that's part of the changes proposed in [#66](https://github.com/SavannahHQ/Savannah/issues/66).
+> **Stock Savannah** uses Slack's older OAuth flow, which was made for Slack's classic apps. Slack no longer lets you create classic apps, so to connect a new Slack app you'll need the updated sign-in proposed in [SavannahHQ/Savannah#73](https://github.com/SavannahHQ/Savannah/pull/73).
 
 ## What Savannah asks for
 

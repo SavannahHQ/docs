@@ -1,6 +1,6 @@
 # Self-hosting Savannah
 
-> These pages describe Savannah with the self-hosting changes proposed in [SavannahHQ/Savannah#66](https://github.com/SavannahHQ/Savannah/issues/66), which let you configure Savannah with environment variables and add a Docker kit for running it on your own server. Until those changes are merged, you can use them from the [RCheesley/Savannah](https://github.com/RCheesley/Savannah) fork. The notes below explain what's different if you're running stock Savannah.
+> These pages describe Savannah with two changes that have been proposed but not yet merged, reading the settings from environment variables ([SavannahHQ/Savannah#71](https://github.com/SavannahHQ/Savannah/pull/71)) and a Docker kit for running it on your own server ([SavannahHQ/Savannah#80](https://github.com/SavannahHQ/Savannah/pull/80)). Until they're merged, you can use them from the [`upgrade/06-deployment` branch](https://github.com/RCheesley/Savannah/tree/upgrade/06-deployment) of the RCheesley/Savannah fork. The notes below explain what's different if you're running stock Savannah.
 
 ## Who this is for
 
@@ -25,7 +25,7 @@ Running your own copy means you're responsible for keeping it up to date, backed
 
 ## How stock Savannah differs
 
-Without the changes from #66, Savannah reads only four settings from the environment, which are `SLACK_CLIENT_ID`, `SLACK_CLIENT_SECRET`, `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET`. Everything else, such as the secret key, debug mode, allowed hosts, email and the other connectors' keys, has to be set in `savannah/settings.py` by hand (or in a local settings file that you load from it).
+Without the environment settings from #71, Savannah reads only four settings from the environment, which are `SLACK_CLIENT_ID`, `SLACK_CLIENT_SECRET`, `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET`. Everything else, such as the secret key, debug mode, allowed hosts, email and the other connectors' keys, has to be set in `savannah/settings.py` by hand (or in a local settings file that you load from it).
 
 On these pages, every setting is given with both its environment variable name and its Django setting name. They're always the same, so with stock Savannah you can add a line like this to `savannah/settings.py` for any setting you need.
 

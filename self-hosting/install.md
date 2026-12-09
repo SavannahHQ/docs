@@ -1,6 +1,6 @@
 # Installing Savannah
 
-This guide runs Savannah on one Linux server with Docker, using the files in the `deploy/` folder. That folder is part of the self-hosting changes proposed in [SavannahHQ/Savannah#66](https://github.com/SavannahHQ/Savannah/issues/66), and you can find it in the [RCheesley/Savannah](https://github.com/RCheesley/Savannah) fork until they're merged.
+This guide runs Savannah on one Linux server with Docker, using the files in the `deploy/` folder. That folder is added by [SavannahHQ/Savannah#80](https://github.com/SavannahHQ/Savannah/pull/80), and until that's merged you can find it on the [`upgrade/06-deployment` branch](https://github.com/RCheesley/Savannah/tree/upgrade/06-deployment) of the RCheesley/Savannah fork.
 
 The image runs Python 3.8, the newest version Savannah's pinned dependencies support. Python 3.8 has reached its end of life and no longer gets updates from the Python project. Moving to a newer Python is planned, so in the meantime keep the rest of the image up to date as described under [Upgrades](operating.html#upgrades).
 
@@ -72,7 +72,7 @@ Create an `A` record (and an `AAAA` record if the server has IPv6) for the name 
 Get the code and copy the example settings files.
 
 ```
-git clone https://github.com/RCheesley/Savannah.git /opt/savannah
+git clone -b upgrade/06-deployment https://github.com/RCheesley/Savannah.git /opt/savannah
 cd /opt/savannah/deploy
 cp .env.example .env
 cp app.env.example app.env
@@ -80,7 +80,7 @@ cp backup.env.example backup.env
 chmod 600 .env app.env backup.env
 ```
 
-Once the changes from #66 are merged, you'll be able to clone `https://github.com/SavannahHQ/Savannah.git` instead.
+Once #80 is merged, you'll be able to clone `https://github.com/SavannahHQ/Savannah.git` instead.
 
 The settings are split across three files, so each service only sees the secrets it needs.
 

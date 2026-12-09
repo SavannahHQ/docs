@@ -28,7 +28,7 @@ Every connector's pages live under `https://savannah.example.org/<connector>/`, 
 
 ## Settings
 
-Each environment variable sets the Django setting of the same name, so `GITHUB_CLIENT_ID` in the environment becomes `settings.GITHUB_CLIENT_ID`. With the changes from [#66](https://github.com/SavannahHQ/Savannah/issues/66), you put them in `deploy/app.env` (see [Installing Savannah](../install.html#configuration)), or in the environment of every process that runs Savannah if you aren't using the Docker kit.
+Each environment variable sets the Django setting of the same name, so `GITHUB_CLIENT_ID` in the environment becomes `settings.GITHUB_CLIENT_ID`. With the environment settings from [SavannahHQ/Savannah#71](https://github.com/SavannahHQ/Savannah/pull/71), you put them in `deploy/app.env` (see [Installing Savannah](../install.html#configuration)), or in the environment of every process that runs Savannah if you aren't using the Docker kit.
 
 Stock Savannah reads only `SLACK_CLIENT_ID`, `SLACK_CLIENT_SECRET`, `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET` from the environment. For any other connector, add its settings to `savannah/settings.py` yourself, either reading them from the environment or setting them directly.
 
