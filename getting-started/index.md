@@ -51,6 +51,8 @@ Luckily Savannah makes this easy! It will periodically look for likely matches b
 
 ![Notification of Member merge suggestions](./MergeSuggestionNotification.png)
 
+See [Suggestions](/admin/suggestions.html) for how to find, accept and reject them, how to merge two members yourself, and how to undo a merge.
+
 ### Assigning Roles to your Members
 
 One of Savannah's guiding principles is that anybody who interacts with anybody in your community is part of that community. That's why it tracks activity from employees and even bots, and includes them in visualizations and reports. But looking at each of these groups individually also has value, which is why filtering by `Role` is built into most Savannah pages.
