@@ -13,3 +13,5 @@ Once you have an API key you can add your Discourse source. If you created an `A
 You will be able to track any of your public Discourse categories as a channel in Savannah, and any private categories that your API key has access to.
 
 > If you use sub-categories in Discourse, these must be tracked separately from the parent category, due to the way Discourse exposes them in their API.
+
+> Running your own copy of Savannah? See [setting up the Discourse connector](/self-hosting/connectors/discourse.html).

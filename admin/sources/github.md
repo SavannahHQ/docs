@@ -11,3 +11,5 @@ If you are not a member of the organization you want to track in Savannah, but i
 ## Channels
 
 Any public repository under your Github organization will be available to track as a Channel in Savannah.
+
+> Running your own copy of Savannah? See [setting up the GitHub connector](/self-hosting/connectors/github.html).
