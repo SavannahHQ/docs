@@ -7,3 +7,5 @@ In order to add a Slack source to your Savannah community you will need to add t
 ## Channels
 
 The Slack source will allow you to track any of your public Slack channels, and any private or shared channels that your user account has permissions to read.
+
+> Running your own copy of Savannah? See [setting up the Slack connector](/self-hosting/connectors/slack.html).

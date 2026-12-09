@@ -104,3 +104,5 @@ Additionally, you will see when a connection exists to a Salesforce record on yo
 
    Additionally, if a Salesforce Account record matches a Savannah CRM Company record, Salesforce will display the date range of member activity (but not the content of the activity), the top Tags from member conversations, a list of Member names and their Engagement Level in the community, and any notes assigned to members of the Company.
    
+
+> Running your own copy of Savannah? See [setting up the Salesforce connector](/self-hosting/connectors/salesforce.html).
