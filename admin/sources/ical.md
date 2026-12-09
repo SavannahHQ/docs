@@ -8,4 +8,4 @@ If your community's events live in a shared calendar, such as Google Calendar, O
 
 The calendar is your only channel, named after the calendar itself.
 
-Savannah imports each event in the calendar. The event's organiser is added as its host and given a `Hosted` contribution, and anyone invited is added as an attendee. People are identified by their email address, so Savannah can suggest merging them with their accounts on your other sources.
+Savannah imports each event in the calendar. The event's organizer is added as its host and given a `Hosted` contribution, and anyone invited is added as an attendee. People are identified by their email address, so Savannah can suggest merging them with their accounts on your other sources.
